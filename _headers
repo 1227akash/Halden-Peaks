@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'sha256-+VoBfw9L6VVdkrPsSJyfZcm5XWVHjW+gWDZoLB5Qgm4='; style-src 'sha256-8fKErKnuReW+zS1wFHNwCWbbdL3fhaFQ57i3L2hCZh0='; img-src data: https://images.higgs.ai; media-src https://d8j0ntlcm91z4.cloudfront.net; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-jl7wNhcotn1VrhcPlbmvbpGltgw6UielIZBlG1Z5n1s='; style-src 'sha256-X650JuiWh2SpJ9yWfiC27SILnncxB/rlDCm+xHCgpl0='; img-src data: https://images.higgs.ai; media-src https://d8j0ntlcm91z4.cloudfront.net; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; frame-ancestors 'none'
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
